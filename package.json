@@ -1,0 +1,33 @@
+{
+  "name": "vista",
+  "productName": "Vista",
+  "version": "1.0.0",
+  "description": "Vista \u2014 wallpaper studio (auto-applies your wallpaper)",
+  "author": "Vista",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.vista.wallpaper",
+    "productName": "Vista",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "icon.ico"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "icon.ico"
+    },
+    "portable": {
+      "artifactName": "Vista.exe"
+    }
+  }
+}

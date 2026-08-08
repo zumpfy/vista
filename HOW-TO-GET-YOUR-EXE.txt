@@ -1,0 +1,35 @@
+GET Vista.exe AUTOMATICALLY — NO INSTALLS, ALL IN YOUR BROWSER
+==============================================================
+A free GitHub server will compile Vista.exe for you and give you a
+permanent download link. About 5 clicks, ~3 minutes of waiting.
+
+1) Make a free account at https://github.com  (skip if you have one).
+
+2) Create a new repository:
+   - Click the + (top-right)  ->  New repository
+   - Name it:  vista
+   - Set it to Public  ->  Create repository
+
+3) Upload these files:
+   - On the new repo page click:  "uploading an existing file"
+   - Drag in EVERYTHING from this folder, INCLUDING the hidden
+     ".github" folder (it holds the build recipe). Easiest way:
+     select all files/folders here and drag them onto the page.
+   - Click "Commit changes".
+
+4) The build starts by itself. Watch it:
+   - Click the "Actions" tab  ->  you'll see "Build Vista.exe" running.
+   - Wait until it shows a green check (~3 minutes).
+
+5) Download your finished app:
+   - Go to the repo's "Releases" (right side of the main page)
+     -> open "Vista 1.0.0" -> download  Vista.exe
+   - (Or: Actions tab -> the finished run -> "Artifacts" -> Vista-Windows-exe)
+
+That Vista.exe is the real, single, double-click app. Share it with anyone.
+
+BONUS — make the website's Download button hand out this exe:
+   - On the Release, right-click the Vista.exe link -> Copy link address
+   - Open Vista.html, find:  const EXE_URL="";
+   - Paste the link between the quotes. Done — the big Download button
+     now downloads the real Vista.exe.
